@@ -36,29 +36,29 @@ export function HeroAnimation() {
       speedY: number
       color: string
 
-      constructor() {
-        this.x = (Math.random() * canvas.width) / devicePixelRatio
-        this.y = (Math.random() * canvas.height) / devicePixelRatio
+      constructor(width: number, height: number) {
+        this.x = Math.random() * width
+        this.y = Math.random() * height
         this.size = Math.random() * 5 + 1
         this.speedX = Math.random() * 2 - 1
         this.speedY = Math.random() * 2 - 1
         this.color = `hsl(${Math.random() * 60 + 200}, 70%, 60%)`
       }
 
-      update() {
+      update(width: number, height: number) {
         this.x += this.speedX
         this.y += this.speedY
 
-        if (this.x > canvas.width / devicePixelRatio || this.x < 0) {
+        if (this.x > width || this.x < 0) {
           this.speedX = -this.speedX
         }
 
-        if (this.y > canvas.height / devicePixelRatio || this.y < 0) {
+        if (this.y > height || this.y < 0) {
           this.speedY = -this.speedY
         }
       }
 
-      draw() {
+      draw(ctx: CanvasRenderingContext2D) {
         ctx.fillStyle = this.color
         ctx.beginPath()
         ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2)
@@ -69,9 +69,11 @@ export function HeroAnimation() {
     // Create particles
     const particlesArray: Particle[] = []
     const particleCount = 50
+    const width = canvas.width / (window.devicePixelRatio || 1)
+    const height = canvas.height / (window.devicePixelRatio || 1)
 
     for (let i = 0; i < particleCount; i++) {
-      particlesArray.push(new Particle())
+      particlesArray.push(new Particle(width, height))
     }
 
     // Animation loop
@@ -99,8 +101,8 @@ export function HeroAnimation() {
 
       // Update and draw particles
       for (let i = 0; i < particlesArray.length; i++) {
-        particlesArray[i].update()
-        particlesArray[i].draw()
+        particlesArray[i].update(width, height)
+        particlesArray[i].draw(ctx)
       }
 
       requestAnimationFrame(animate)
