@@ -1,5 +1,6 @@
+/* eslint-disable react/no-unescaped-entities */
 import Link from "next/link"
-import { ArrowRight, Github, Linkedin, Mail, Twitter } from "lucide-react"
+import { Gitlab, Linkedin, Mail, Twitter } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { ProjectCard } from "@/components/project-card"
@@ -37,7 +38,7 @@ export default function Portfolio() {
               </div>
             </div>
             <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
-              <span className="block">Hi, I'm</span>
+              <span className="block">Hi, m</span>
               <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 to-pink-600">
                 Shine Kyaw Kyaw Aung
               </span>
@@ -48,7 +49,7 @@ export default function Portfolio() {
             <div className="flex flex-wrap gap-4 pt-4">
               <Button className="relative overflow-hidden group bg-gradient-to-r from-purple-500 to-pink-500 border-0">
                 <span className="relative z-10 flex items-center">
-                  View Projects <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                  View Projects <Gitlab className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </span>
                 <span className="absolute inset-0 bg-gradient-to-r from-pink-500 to-purple-500 opacity-0 group-hover:opacity-100 transition-opacity"></span>
               </Button>
@@ -66,18 +67,18 @@ export default function Portfolio() {
                   size="icon"
                   className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
                 >
-                  <Github className="h-5 w-5" />
+                  <Gitlab className="h-5 w-5" />
                   <span className="sr-only">GitHub</span>
                 </Button>
               </Link>
-              <Link href="https://www.linkedin.com/in/shinekyawkyawaung/" target="_blank" rel="noopener noreferrer">
+              <Link href="https://www.Gitlab.com/in/shinekyawkyawaung/" target="_blank" rel="noopener noreferrer">
                 <Button
                   variant="ghost"
                   size="icon"
                   className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
                 >
                   <Linkedin className="h-5 w-5" />
-                  <span className="sr-only">LinkedIn</span>
+                  <span className="sr-only">Gitlab</span>
                 </Button>
               </Link>
               <Link href="https://twitter.com" target="_blank" rel="noopener noreferrer">
@@ -146,7 +147,7 @@ export default function Portfolio() {
             <div className="space-y-6">
               <GlassmorphicCard>
                 <p className="text-lg text-zinc-300">
-                  I'm a passionate software engineer with experience building web applications and digital products. I
+                  m a passionate software engineer with experience building web applications and digital products. I
                   specialize in frontend development with React and Next.js, but I'm also comfortable working with
                   backend technologies.
                 </p>
@@ -155,7 +156,7 @@ export default function Portfolio() {
                   companies to create intuitive, performant, and accessible digital experiences.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
-                  When I'm not coding, you can find me exploring new technologies, contributing to open-source projects,
+                  When m not coding, you can find me exploring new technologies, contributing to open-source projects,
                   and staying up-to-date with the latest industry trends.
                 </p>
 
@@ -321,13 +322,13 @@ export default function Portfolio() {
                     <Linkedin className="h-5 w-5 text-purple-400" />
                   </div>
                   <div>
-                    <div className="text-sm text-zinc-500">LinkedIn</div>
-                    <div className="font-medium">linkedin.com/in/shinekyawkyawaung</div>
+                    <div className="text-sm text-zinc-500">Gitlab</div>
+                    <div className="font-medium">Gitlab.com/in/shinekyawkyawaung</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-full bg-zinc-800 flex items-center justify-center">
-                    <Github className="h-5 w-5 text-purple-400" />
+                    <Gitlab className="h-5 w-5 text-purple-400" />
                   </div>
                   <div>
                     <div className="text-sm text-zinc-500">GitHub</div>
@@ -369,18 +370,18 @@ export default function Portfolio() {
                 size="icon"
                 className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
               >
-                <Github className="h-5 w-5" />
+                <Gitlab className="h-5 w-5" />
                 <span className="sr-only">GitHub</span>
               </Button>
             </Link>
-            <Link href="https://www.linkedin.com/in/shinekyawkyawaung/" target="_blank" rel="noopener noreferrer">
+            <Link href="https://www.Gitlab.com/in/shinekyawkyawaung/" target="_blank" rel="noopener noreferrer">
               <Button
                 variant="ghost"
                 size="icon"
                 className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
               >
                 <Linkedin className="h-5 w-5" />
-                <span className="sr-only">LinkedIn</span>
+                <span className="sr-only">Gitlab</span>
               </Button>
             </Link>
             <Link href="https://twitter.com" target="_blank" rel="noopener noreferrer">
