@@ -3,7 +3,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { ArrowUpRight, Github } from "lucide-react"
+import { ArrowUpRight, Gitlab } from "lucide-react"
 import { motion } from "framer-motion"
 
 import { Button } from "@/components/ui/button"
@@ -61,7 +61,7 @@ export function ProjectCard({ title, description, tags, image, demoUrl, repoUrl 
             <div className="flex justify-between mt-auto pt-4 border-t border-zinc-700/50">
               <Button variant="ghost" size="sm" className="text-zinc-400 hover:text-white hover:bg-zinc-700/50" asChild>
                 <Link href={repoUrl} target="_blank" rel="noopener noreferrer">
-                  <Github className="mr-2 h-4 w-4" />
+                  <Gitlab className="mr-2 h-4 w-4" />
                   Code
                 </Link>
               </Button>
