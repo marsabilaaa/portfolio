@@ -243,7 +243,7 @@ export default function Portfolio() {
 
                 <div className="mt-8">
                   <Link
-                    href="https://ik.imagekit.io/marsa/CV%20Marsa.pdf?updatedAt=1759743942109"
+                    href="https://ik.imagekit.io/marsa/CV-Marsa.pdf.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     download
