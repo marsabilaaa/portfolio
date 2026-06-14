@@ -1,7 +1,7 @@
 /* eslint-disable @next/next/no-img-element */
 /* eslint-disable react/no-unescaped-entities */
 import Link from "next/link";
-import { Gitlab, Linkedin, Mail } from "lucide-react";
+import { Linkedin, Mail, Github } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/components/project-card";
@@ -52,14 +52,14 @@ export default function Portfolio() {
             <div className="flex justify-center gap-4 pt-4">
               <div>
                 <Link
-                  href="https://www.gitlab.com/marsabilaaa"
+                  href="https://www.github.com/marsabilaaa"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   <Button className="relative overflow-hidden group bg-gradient-to-r from-purple-500 to-pink-500 border-0">
                     <span className="relative z-10 flex items-center">
                       View Projects{" "}
-                      <Gitlab className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                      <Github className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                     </span>
                     <span className="absolute inset-0 bg-gradient-to-r from-pink-500 to-purple-500 opacity-0 group-hover:opacity-100 transition-opacity"></span>
                   </Button>
@@ -78,7 +78,7 @@ export default function Portfolio() {
             </div>
             <div className="flex justify-center  gap-4 pt-4">
               <Link
-                href="https://www.gitlab.com/marsabilaaa"
+                href="https://www.github.com/marsabilaaa"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -87,7 +87,7 @@ export default function Portfolio() {
                   size="icon"
                   className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
                 >
-                  <Gitlab className="h-5 w-5" />
+                  <Github className="h-5 w-5" />
                   <span className="sr-only">GitHub</span>
                 </Button>
               </Link>
@@ -149,8 +149,24 @@ export default function Portfolio() {
               description="This portfolio website built with Next.js and Tailwind CSS."
               tags={["Next.js", "Tailwind CSS", "Framer Motion", "TypeScript"]}
               image="https://ik.imagekit.io/marsa/portfolioss.jpg?updatedAt=1759641434720"
-              demoUrl="https://marsa-salsabila.netlify.app/"
-              repoUrl="https://gitlab.com/marsabilaaa/portfolio"
+              demoUrl="https://marsa-salsabila.vercel.app"
+              repoUrl="https://github.com/marsabilaaa/portfolio"
+            />
+            <ProjectCard
+              title="Chptr"
+              description="Writing tools editor built with Next.js and Supabase."
+              tags={["Next.js", "shadcn/ui", "TypeScript", "Supabase"]}
+              image="https://ik.imagekit.io/marsa/chptr.png"
+              demoUrl="https://chaptr-write.vercel.app"
+              repoUrl="https://github.com/marsabilaaa/chptr"
+            />
+            <ProjectCard
+              title="Face & Feature Detector"
+              description="Simple web application that detects facial sensory organs using OpenCV."
+              tags={["OpenCV", "Python", "HTML/CSS"]}
+              image="https://ik.imagekit.io/marsa/haar.png"
+              demoUrl="https://facial-sensory-organs-detector.vercel.app"
+              repoUrl="https://github.com/marsabilaaa/deteksi_alat_indera_wajah"
             />
             <ProjectCard
               title="Innovation System Information Website"
@@ -202,16 +218,18 @@ export default function Portfolio() {
               <GlassmorphicCard>
                 <p className="text-lg text-zinc-300">
                   I am Marsa Salsabila, a motivated recent graduate with a
-                  background in Computer Science at Universitas Jenderal
-                  Soedirman with a GPA of 3.75/4.00. Eager to apply skills in
-                  Software Engineering and grow within a dynamic organization.
+                  background in Computer Science with a GPA of 3.75/4.00. Eager
+                  to apply skills in Software Engineering and grow within a
+                  dynamic organization.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
-                  With a solid foundation in both front-end and back-end
-                  technologies, during my internship, I developed a hospital
-                  website using the Laravel framework and innovation system
-                  information with NextJS. I also have experience from
-                  organizing events.
+                  Results-driven Full-Stack Developer with 3+ years of hands-on
+                  experience building and optimizing web applications using
+                  Next.js, Django, and Laravel. Proven track record of improving
+                  system performance (70%+ faster API load times, 50% reduction
+                  in deployment overhead) across education, telecommunications,
+                  and healthcare domains. Adept at Agile/Scrum delivery and
+                  CI/CD pipelines.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
                   I am committed to delivering high-quality solutions and
@@ -243,7 +261,7 @@ export default function Portfolio() {
 
                 <div className="mt-8">
                   <Link
-                    href="https://ik.imagekit.io/marsa/CV-Marsa.pdf.pdf"
+                    href="https://ik.imagekit.io/marsa/Marsa_Salsabila_CV.docx.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     download
@@ -340,11 +358,11 @@ export default function Portfolio() {
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-full bg-zinc-800 flex items-center justify-center">
-                    <Gitlab className="h-5 w-5 text-purple-400" />
+                    <Github className="h-5 w-5 text-purple-400" />
                   </div>
                   <div>
-                    <div className="text-sm text-zinc-500">Gitlab</div>
-                    <div className="font-medium">gitlab.com/marsabilaaa</div>
+                    <div className="text-sm text-zinc-500">Github</div>
+                    <div className="font-medium">github.com/marsabilaaa</div>
                   </div>
                 </div>
               </div>
@@ -377,47 +395,47 @@ export default function Portfolio() {
               © {new Date().getFullYear()} Marsa Salsabila. All rights reserved.
             </p>
           </div>
-           <div className="flex gap-4">
-              <Link
-                href="https://www.gitlab.com/marsabilaaa"
-                target="_blank"
-                rel="noopener noreferrer"
+          <div className="flex gap-4">
+            <Link
+              href="https://www.github.com/marsabilaaa"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button
+                variant="ghost"
+                size="icon"
+                className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
               >
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
-                >
-                  <Gitlab className="h-5 w-5" />
-                  <span className="sr-only">GitHub</span>
-                </Button>
-              </Link>
-              <Link
-                href="https://www.linkedin.com/in/marsa-salsabila/"
-                target="_blank"
-                rel="noopener noreferrer"
+                <Github className="h-5 w-5" />
+                <span className="sr-only">GitHub</span>
+              </Button>
+            </Link>
+            <Link
+              href="https://www.linkedin.com/in/marsa-salsabila/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Button
+                variant="ghost"
+                size="icon"
+                className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
               >
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
-                >
-                  <Linkedin className="h-5 w-5" />
-                  <span className="sr-only">Linkedin</span>
-                </Button>
-              </Link>
+                <Linkedin className="h-5 w-5" />
+                <span className="sr-only">Linkedin</span>
+              </Button>
+            </Link>
 
-              <Link href="mailto:marsabilaaa@gmail.com">
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
-                >
-                  <Mail className="h-5 w-5" />
-                  <span className="sr-only">Email</span>
-                </Button>
-              </Link>
-            </div>
+            <Link href="mailto:marsabilaaa@gmail.com">
+              <Button
+                variant="ghost"
+                size="icon"
+                className="rounded-full bg-zinc-800/50 hover:bg-zinc-800 text-zinc-400 hover:text-white"
+              >
+                <Mail className="h-5 w-5" />
+                <span className="sr-only">Email</span>
+              </Button>
+            </Link>
+          </div>
         </div>
       </footer>
     </div>

@@ -92,7 +92,7 @@ export function FloatingNav() {
                 </Link>
               ))}
               <Link
-                href="https://ik.imagekit.io/marsa/CV-Marsa.pdf.pdf"
+                href="https://ik.imagekit.io/marsa/Marsa_Salsabila_CV.docx.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-bold text-lg mr-4"
@@ -128,7 +128,7 @@ export function FloatingNav() {
               </Link>
             ))}
             <Link
-              href="https://ik.imagekit.io/marsa/CV-Marsa.pdf.pdf"
+              href="https://ik.imagekit.io/marsa/Marsa_Salsabila_CV.docx.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="font-bold text-lg mr-4"
